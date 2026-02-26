@@ -1,0 +1,215 @@
+/* Moonlight White & Purple Theme */
+
+.moonlight-sidebar {
+  background: linear-gradient(180deg, #0f0c29 0%, #302b63 50%, #24243e 100%) !important;
+  min-height: 100vh;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 25px rgba(138, 43, 226, 0.2);
+  transition: all 0.3s ease;
+}
+
+/* Sidebar Header/Title */
+.moonlight-sidebar::before {
+  content: "Admin Panel";
+  display: block;
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 1.5rem 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  background: linear-gradient(90deg, #8a2be2 0%, #9370db 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  letter-spacing: 1px;
+}
+
+/* Sidebar items group */
+.sidebar-group {
+  padding: 0 0.5rem;
+}
+
+/* Main sidebar items */
+.sidebar-item {
+  color: #e2e8f0 !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  margin: 4px 0 !important;
+  padding: 12px 16px !important;
+  transition: all 0.3s ease !important;
+  border: 1px solid transparent !important;
+}
+
+.sidebar-item:hover {
+  background: linear-gradient(90deg, rgba(138, 43, 226, 0.2) 0%, rgba(147, 112, 219, 0.1) 100%) !important;
+  color: #fff !important;
+  border-color: #8a2be2 !important;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(138, 43, 226, 0.3);
+}
+
+.sidebar-item.active {
+  background: linear-gradient(90deg, #8a2be2 0%, #9370db 100%) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 15px rgba(138, 43, 226, 0.4);
+}
+
+/* Icons */
+.sidebar-item svg {
+  color: #c4b5fd !important;
+  transition: all 0.3s ease;
+}
+
+.sidebar-item:hover svg {
+  color: #fff !important;
+  transform: scale(1.1);
+}
+
+.sidebar-item.active svg {
+  color: #fff !important;
+}
+
+/* Collapse/Settings section */
+.sidebar-collapse {
+  color: #e2e8f0 !important;
+  background: transparent !important;
+  border-radius: 8px !important;
+  margin: 8px 0 !important;
+  padding: 12px 16px !important;
+  border: 1px solid transparent !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-collapse:hover {
+  background: rgba(138, 43, 226, 0.15) !important;
+  border-color: rgba(138, 43, 226, 0.5) !important;
+}
+
+.sidebar-collapse > button {
+  color: inherit !important;
+  background: transparent !important;
+}
+
+.sidebar-collapse > button:hover {
+  color: #fff !important;
+}
+
+.sidebar-collapse > button svg {
+  color: #c4b5fd !important;
+}
+
+/* Sub-items */
+.sidebar-subitem {
+  color: #cbd5e0 !important;
+  background: transparent !important;
+  padding: 10px 16px 10px 32px !important;
+  margin: 2px 0 !important;
+  border-left: 2px solid transparent !important;
+  border-radius: 0 8px 8px 0 !important;
+  transition: all 0.3s ease !important;
+}
+
+.sidebar-subitem:hover {
+  color: #fff !important;
+  background: rgba(138, 43, 226, 0.1) !important;
+  border-left-color: #8a2be2 !important;
+  padding-left: 36px !important;
+}
+
+.sidebar-subitem svg {
+  color: #a78bfa !important;
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* Logout item special styling */
+.logout-item {
+  margin-top: 2rem !important;
+  background: rgba(255, 255, 255, 0.05) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.logout-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.logout-item:hover::before {
+  left: 100%;
+}
+
+.logout-item:hover {
+  background: rgba(220, 38, 38, 0.2) !important;
+  border-color: #ef4444 !important;
+  color: #fecaca !important;
+}
+
+.logout-item:hover svg {
+  color: #fecaca !important;
+}
+
+/* Scrollbar styling */
+.moonlight-sidebar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.moonlight-sidebar::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.moonlight-sidebar::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #8a2be2, #9370db);
+  border-radius: 3px;
+}
+
+.moonlight-sidebar::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #9a4aff, #a78bfa);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .moonlight-sidebar {
+    width: 100% !important;
+    min-height: auto;
+  }
+  
+  .sidebar-item:hover {
+    transform: translateX(0);
+  }
+}
+
+/* Animation for sidebar items */
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.sidebar-item, .sidebar-collapse {
+  animation: slideIn 0.5s ease forwards;
+  opacity: 0;
+}
+
+.sidebar-item:nth-child(1) { animation-delay: 0.1s; }
+.sidebar-item:nth-child(2) { animation-delay: 0.15s; }
+.sidebar-item:nth-child(3) { animation-delay: 0.2s; }
+.sidebar-item:nth-child(4) { animation-delay: 0.25s; }
+.sidebar-item:nth-child(5) { animation-delay: 0.3s; }
+.sidebar-item:nth-child(6) { animation-delay: 0.35s; }
+.sidebar-collapse { animation-delay: 0.4s; }
+.logout-item { animation-delay: 0.45s; }
